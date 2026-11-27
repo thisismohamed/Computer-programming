@@ -58,3 +58,17 @@ dynamic_cast
 reinterpret_cast
 static_cast
 extern
+bitor
+bitand
+this
+asm
+typedef
+explicit
+catch
+do
+not
+not_eq
+operator
+auto
+sizeof
+template
