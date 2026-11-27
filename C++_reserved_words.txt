@@ -28,7 +28,6 @@ typeid
 typename
 virtual
 or
-or_eq
 and
 and_eq
 class
