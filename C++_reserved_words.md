@@ -1,78 +1,78 @@
-## (Reserved words) الكلمات المحجوزة 
+## الكلمات المحجوزة (Reserved words)
 
 وتسمي كذلك بالكلمات المفتاحية (Key words) وهي عناصر نصية سبق تحديدها وتعريفها وهي تحمل معاني خاصة للمترجم ولايمكن استخدامها الا للأغراض التي وضعت لأجلها ويوجود حاليا 74 كلمة مفتاحية وتكتب هذه الكلمات المحجوزة بالأحرف الصغيرة lowercase letters وهي تحمل معني خاص للمترجم لايمكن تغيره وتستخدم هذه الكلمات بالاضافة الي قوانين لغة C++ في تركيب تعابير وعبارات برامج لغة C++ ولا يمكن استخدام هذه الكلمات المحجوزة لعدم ارباك المترجم لغة C++ حساسة لحالة الحروف فإذا استخدمت متغير بإسم sum وأخر باسم Sum فان لغة C++ ستعتبرهما متغيرين مختلفين (لذا يجب الالتزام بحالة الحروف الصحيحة عند كتابة برامج بلغة C++)
 
-case
-goto
-double
-export
-friend
-long
-private
-return
-if
-throw
-else
-void
-while
-compl
-or_eq
-break
-continue
-int
-for
-try
-bool
-true
-false
-struct
-switch
-default
-typeid
-typename
-virtual
-or
-and
-and_eq
-class
-public
-static
-const
-register
-delete
-enum
-new
-inline
-using
-namespace
-char
-wchar_t
-float
-short
-signed
-unsigned
-mutable
-volatile
-protected
-xor
-xor_eq
-const_cast
-dynamic_cast
-reinterpret_cast
-static_cast
-extern
-bitor
-bitand
-this
-asm
-typedef
-explicit
-catch
-do
-not
-not_eq
-operator
-auto
-sizeof
-template
-union
+* `case`
+* `goto`
+* `double`
+* `export`
+* `friend`
+* `long`
+* `private`
+* `return`
+* `if`
+* `throw`
+* `else`
+* `void`
+* `while`
+* `compl`
+* `or_eq`
+* `break`
+* `continue`
+* `int`
+* `for`
+* `try`
+* `bool`
+* `true`
+* `false`
+* `struct`
+* `switch`
+* `default`
+* `typeid`
+* `typename`
+* `virtual`
+* `or`
+* `and`
+* `and_eq`
+* `class`
+* `public`
+* `static`
+* `const`
+* `register`
+* `delete`
+* `enum`
+* `new`
+* `inline`
+* `using`
+* `namespace`
+* `char`
+* `wchar_t`
+* `float`
+* `short`
+* `signed`
+* `unsigned`
+* `mutable`
+* `volatile`
+* `protected`
+* `xor`
+* `xor_eq`
+* `const_cast`
+* `dynamic_cast`
+* `reinterpret_cast`
+* `static_cast`
+* `extern`
+* `bitor`
+* `bitand`
+* `this`
+* `asm`
+* `typedef`
+* `explicit`
+* `catch`
+* `do`
+* `not`
+* `not_eq`
+* `operator`
+* `auto`
+* `sizeof`
+* `template`
+* `union`
