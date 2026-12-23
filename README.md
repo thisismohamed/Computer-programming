@@ -2,9 +2,37 @@
 
 مرجع عربي مبسط لمفاهيم برمجة الحاسوب ولغة C++.
 
+## تنزيل المستودع
+
+```bash
+git clone https://github.com/thisismohamed/Computer-programming.git
+cd Computer-programming
+```
+
+بدون Git، يمكنك تنزيل المستودع كملف ZIP من زر **Code** ثم اختياره **Download ZIP** واستخراج الملفات.
+
+## تشغيل وعرض الأدوات والمحتوى
+
+هذا المستودع يحتوي حاليًا على ملفات توثيق Markdown وليس برنامجًا تنفيذيًا، لذلك لا يلزم تثبيت أي مكتبات تشغيل.
+
+- افتح [`computer programming.md`](./computer%20programming.md) مباشرةً على GitHub لقراءة المرجع.
+- افتحه في محرر يدعم Markdown مثل VS Code للعرض المنسق.
+- يمكن معاينة الملف في VS Code بالضغط على `Ctrl+Shift+V`.
+
+عند استخدام VS Code يمكن بدء العمل من مجلد المستودع:
+
+```bash
+code .
+```
+
+## المتطلبات الاختيارية
+
+- Git لتنزيل المستودع من سطر الأوامر.
+- محرر نصوص يدعم Markdown، مثل Visual Studio Code.
+
 ## المحتويات
 
-يوجد المرجع الرئيسي في ملف [`computer programming.md`](./computer%20programming.md)، ويشمل:
+يوجد المرجع الرئيسي في [`computer programming.md`](./computer%20programming.md)، ويشمل:
 
 - مكونات نظم الحاسب والبرمجيات والبيانات والمستخدمين
 - المفاهيم الأساسية لغات البرمجة
